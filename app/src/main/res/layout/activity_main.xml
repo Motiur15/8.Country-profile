@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/black"
+    tools:context=".MainActivity">
+
+
+
+    <Button
+        android:id="@+id/bdButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bangladesh"
+        android:drawableLeft="@drawable/bdflagicon"
+        style="@style/Widget.AppCompat.Button.Colored"
+        ></Button>
+
+    <Button
+        android:id="@+id/pakistanButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pakistan"
+        android:drawableLeft="@drawable/pkflagicon"
+
+        style="@style/Widget.AppCompat.Button.Colored"
+        ></Button>
+
+    <Button
+        android:id="@+id/usaButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawableLeft="@drawable/usaflagicon"
+        android:text="USA"
+        style="@style/Widget.AppCompat.Button.Colored"
+        ></Button>
+
+</LinearLayout>
